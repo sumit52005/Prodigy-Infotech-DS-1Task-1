@@ -26,7 +26,7 @@ The code reads population data from a `.csv` file (`API_SP.POP.TOTL_DS2_en_csv_v
 
 ## 📈 Output
 A bar chart showing:
-- Country Name (X-axis)
+- Country Name (X-axis
 - Population in 2024 (Y-axis)
 
 ## 🧠 Learnings
